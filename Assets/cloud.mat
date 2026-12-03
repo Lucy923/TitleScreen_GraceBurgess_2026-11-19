@@ -58,8 +58,8 @@ Material:
     - _Noise_Edge_2: 1.3
     - _Noise_Height: 73.04
     - _Noise_Power: 1.49
-    - _Noise_Scale: 0.02
-    - _Noise_Speed: 30
+    - _Noise_Scale: 0.01
+    - _Noise_Speed: 100
     - _QueueControl: 0
     - _QueueOffset: 0
     m_Colors:
