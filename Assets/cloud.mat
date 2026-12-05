@@ -52,24 +52,25 @@ Material:
     m_Ints: []
     m_Floats:
     - _Base_Scale: 0.003
-    - _Base_Speed: 30
+    - _Base_Speed: 51.7
     - _Base_Strength: 4.23
     - _Curvature_Radius: 300
-    - _Emission_Strength: 0.9
-    - _Fresnel_Opacity: 23.2
-    - _Fresnel_Power: 9.47
+    - _Emission_Strength: -0.16
+    - _FadeDepth: 211.98
+    - _Fresnel_Opacity: 2.5
+    - _Fresnel_Power: 6.28
     - _Noise_Edge_1: -0.47
     - _Noise_Edge_2: 1.3
-    - _Noise_Height: 47.8
+    - _Noise_Height: 98.89
     - _Noise_Power: 1.49
     - _Noise_Scale: 0.01
-    - _Noise_Speed: 135.8
+    - _Noise_Speed: 0
     - _QueueControl: 0
     - _QueueOffset: 0
     m_Colors:
     - _Colour_Peak: {r: 1, g: 0.99901086, b: 0.8666667, a: 0}
     - _Colour_Valley: {r: 0, g: 0.53402865, b: 0.88235295, a: 0}
-    - _Noise_Remap: {r: -0.24, g: 0.95, b: -1.6, a: 0.61}
+    - _Noise_Remap: {r: 0.82, g: 2.98, b: 0.09, a: 4.79}
     - _Rotate_Projector: {r: 1, g: 0, b: 0, a: 29.4}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
